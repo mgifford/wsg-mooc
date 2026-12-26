@@ -16,7 +16,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@liascript/devserver": "^1.2.1--1.0.3"
+    "@liascript/devserver": "^1.6.1--2.7.2"
   },
   "devDependencies": {
     "jest": "^29.7.0"
